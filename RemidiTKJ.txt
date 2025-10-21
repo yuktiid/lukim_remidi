@@ -1,0 +1,6 @@
+1. Buat halaman yang memuat
+	- header yang memuat(logo dan menu(home, about, kontak)) dan diberi 	  CSS internal css
+	- konten terserah yang penting menarik dan memuat nama masing masing
+	- footer dengn bertuliskan remidial tkj1
+2. push ke GitHub masing masing
+3. upload di netlifay
